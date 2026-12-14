@@ -1,0 +1,7 @@
+# local upload helpers and generated font artifacts
+.upload/
+_local/
+*.bdf
+*.bin
+__pycache__/
+*.pyc
